@@ -2,14 +2,15 @@ body{
     height: 100%;
     width: 100%;
     margin: 0px;
+    background: rgba(0, 0, 0, 0.774);
 }
 main{
     display: grid;
     grid-template-areas: 
     'he he he'
     'na na na'
-    'scu sc6 sc7'
-    'sc4 sc4 sc4'
+    'sc sc sc'
+    'sc sc sc'
     'fo fo fo'
     ;
     width: 100%;
@@ -19,47 +20,166 @@ main{
     grid-template-rows: 
     10%
     20%
-    40%
-    20%
+    40vh
+    40vh
     10%
     ;
-
-    column-width: 1Fr;
+}
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
 }
 
 .head{
     grid-area: he;
-    background-color: blueviolet;
+    background-image: url(/img/header_bild.jpg);
     margin: 0px;
     padding: 2px;
     text-align: center;
-    font-size: 55px;
-    font-family:Helvetica;
-    color: rgb(8, 8, 213);
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(8, 213, 97);
+    font-size: 40px;
+
 }
 .navy{
     grid-area: na;
     background-image: url(/img/Dann.jpg);
 }
-.sec1{
-    grid-area: scu;
-    background-image: url(/img/bild2.jpg);
+.navy p{
     text-align: center;
-    align-content:flex-end;
-    color: red;
-    text-shadow: 3cap;
-    font-size: 30px;
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 0;
+    font-style: normal;
+    font-size: medium;
+    color: rgb(147, 42, 165);
+    background-color: black;
 }
-.sec2{
-    grid-area: sc6;
-    background-image:url(/img/bild3.jpg);
-    text-align: center;
-    align-content:flex-end;
+
+.container{
+    grid-area: sc;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+.bild{
+    background: blue ;
+    width: 270px;
+    margin: 10px ;
+    border-radius: 15px 15px 0 0;
+}
+.card-image{
+    background-color: navajowhite ;
+    height: 170px;
+    margin-bottom: 15px;
+    background-size: cover;
+}
+.bild-1{
+    background-image: url(/img/bild2.jpg);
 
 }
-.sec3{
-    grid-area: sc7;
-    background-image:url(/img/bild4.jpg);
+.bild-2{
+    background-image: url(/img/bild3.jpg) ;
+}
+.bild-3{
+    background-image:url(/img/bild4.jpg) ;
+}
+.bild h2{
+    padding: 10px;
+
+}
+.bild p{
+    padding:10px ;
+
+}
+
+.bild a{
+    background-color: black ;
+    color: wheat ;
+    padding: 15px 20px;
+    display: block;
     text-align: center;
-    align-content:flex-end;
+    margin: 20px 50px;
+    text-decoration: none;
+}
+.bild:hover{
+    background-color: black;
+    color: wheat;
+    cursor: pointer;
+    transform: scale(1.03);
+    transition: all 1s ease;
+}
+
+footer{
+    grid-area: fo;
+    background-color: rgb(141, 2, 134);
+}
+.fot h2{
+    color: chocolate;
+}
+.fot:hover{
+    background-color: rgb(193, 1, 1);
+    color: wheat;
+    cursor: pointer;
+    transform: scale(1.03);
+    transition: all 1s ease;
+}
+
+
+.headl{
+    grid-area: he;
+    background-image: url(/img/andra_header.jpg) ;
+    margin: 0px;
+    padding: 2px;
+    text-align: center;
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(8, 213, 97);
+    font-size: 40px;
+
+}
+
+
+.bi-1{
+    background-image: url(/img/bild2.jpg);
+
+}
+.bi-2{
+    background-image: url(/img/bild3.jpg) ;
+}
+.bi-3{
+    background-image:url(/img/bild4.jpg) ;
+}
+.bi-4{
+    background-image: url(/img/andra_header.jpg);
+}
+.bi h2{
+    padding: 10px;
+
+}
+.bi p{
+    padding:10px ;
+
+}
+
+.bi a{
+    background-color: black ;
+    color: wheat ;
+    padding: 15px 20px;
+    display: block;
+    text-align: center;
+    margin: 20px 50px;
+    text-decoration: none;
+}
+.bi:hover{
+    background-color: black;
+    color: wheat;
+    cursor: pointer;
+    transform: scale(1.03);
+    transition: all 1s ease;
 }
