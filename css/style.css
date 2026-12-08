@@ -3,6 +3,7 @@ body{
     width: 100%;
     margin: 0px;
     background-image: url(/img/backgrund.jpg);
+    
 }
 .forst{
     display: grid;
@@ -45,6 +46,13 @@ body{
     40vh
     10%
     ;
+}
+.bodyy{
+    height: 100%;
+    width: 100%;
+    margin: 0px;
+    background-image: url(/img/Skärmbild\ 2026-12-08\ 161455.png);
+    
 }
 
 *{
@@ -113,15 +121,7 @@ body{
 .navbar li{
     float: left;
 }
-.navbar p{
-    text-align: center;
-    font-family: "Press Start 2P", system-ui;
-    font-weight: 0;
-    font-style: normal;
-    font-size: medium;
-    color: rgb(147, 42, 165);
-    background-color: black;
-}
+
 
 .container{
     grid-area: sc;
@@ -155,11 +155,14 @@ body{
     background-image:url(/img/bild4.jpg) ;
 }
 .bild h2{
-    padding: 10px;
+    padding: 5px;
+    font-family: "Press Start 2P", system-ui;
+    font-size: 25px;
 
 }
 .bild p{
     padding:10px ;
+    font-size: 25px;
 
 }
 
@@ -197,7 +200,7 @@ body{
     background-color: rgb(142, 139, 139);
     color: wheat;
     cursor: pointer;
-    transform: scale(1.03);
+    transform: scale(1);
     transition: all 1s ease;
 }
 
@@ -209,31 +212,35 @@ body{
 }
 
 .bi-1{
-    background-image: url(/img/bild2.jpg);
+    background-image: url(/img/bild5.jpg);
 
 }
 .bi-2{
-    background-image: url(/img/bild3.jpg) ;
+    background-image: url(/img/bild6.jpg) ;
 }
 .bi-3{
-    background-image:url(/img/bild4.jpg) ;
+    background-image:url(/img/bild7.jpg) ;
 }
 .bi-4{
     grid-area: sc1 ;
-    background-image: url(/img/andra_header.jpg);
+    background-image: url(/img/bild8.jpg);
+    
 }
 .bi h2{
     padding: 10px;
+    color: aqua;
+    font-family: "Press Start 2P", system-ui;
 
 }
 .bi p{
     padding:10px ;
+    color: aliceblue;
 
 }
 
 .bi a{
     background-color: black ;
-    color: wheat ;
+    color: rgb(190, 245, 179) ;
     padding: 15px 20px;
     display: block;
     text-align: center;
@@ -246,4 +253,108 @@ body{
     cursor: pointer;
     transform: scale(1.03);
     transition: all 1s ease;
+}
+.trel{
+    height: 100%;
+    width: 100%;
+    margin: 0px;
+    background-image: url(/img/purpleed-image_721440-659);
+}
+.tredje{
+    display: grid;
+    grid-template-areas: 
+    'he he he'
+    'na na na'
+    'sc sc sc'
+    'sc sc sc'
+    'fo fo fo'
+    ;
+    width: 100%;
+    height: 100vh;
+    margin: 0;
+    grid-template-columns: 33% 33% 34%;
+    grid-template-rows: 
+    20%
+    10%
+    40vh
+    40vh
+    10%
+    ;
+}
+
+.hea{
+    grid-area: he;
+    background-image: url(/img/header_bild.jpg);
+    margin: 0px;
+    padding: 40px;
+    text-align: center;
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(8, 213, 97);
+    font-size: 40px;
+    flex-wrap: nowrap;
+
+}
+.bil{
+    background: rgb(196, 2, 173) ;
+    width: 270px;
+    margin: 10px ;
+    border-radius: 15px 15px 0 0;
+}
+
+.card-image{
+    background-color: navajowhite ;
+    height: 170px;
+    margin-bottom: 15px;
+    background-size: cover;
+}
+.bil-1{
+    background-image: url(/img/sponsor.jpg);
+
+}
+.bil-2{
+    background-image: url(/img/anstallda.jpg) ;
+}
+.bil-3{
+    background-image:url(/img/nyaste_spel.jpg) ;
+}
+.bil h2{
+    padding: 10px;
+    font-size: 25px;
+    color: rgb(4, 197, 203);
+    font-family: "Press Start 2P", system-ui;
+
+}
+.bil p{
+    padding:10px ;
+    color: rgb(4, 197, 203);
+    font-size: medium;
+    padding-left: 5px;
+    padding-right: 5px;
+    font-family: cursive;
+
+}
+
+.bil a{
+    background-color: black ;
+    color: wheat ;
+    padding: 15px 20px;
+    display: block;
+    text-align: center;
+    margin: 20px 50px;
+    text-decoration: none;
+}
+.bil:hover{
+    background-color: rgb(31, 29, 3);
+    color: wheat;
+    cursor: pointer;
+    transform: scale(1.03);
+    transition: all 1s ease;
+}
+
+.tre{
+    grid-area: sc;
+    background-image: url(/img/bild3.jpg);
+    height: 100px;
 }
