@@ -27,25 +27,17 @@ body{
     ;
 }
 .andra{
-    display: grid;
-    grid-template-areas: 
-    'he he he'
-    'na na na'
-    'sc sc sc'
-    'sc1 sc1 sc1'
-    'fo fo fo'
-    ;
-    width: 100%;
-    height: 100vh;
-    margin: 0px;
-    grid-template-columns: 33% 33% 34%;
-    grid-template-rows: 
-    20%
-    10%
-    40vh
-    40vh
-    10%
-    ;
+        display: grid;
+        grid-template-areas: 
+            'he he he'
+            'na na na'
+            'sc sc sc'
+            'fo fo fo';
+        width: 100%;
+        min-height: 100vh; 
+        margin: 0px;
+        grid-template-columns: 33% 33% 34%;
+        grid-template-rows: auto auto 1fr auto; 
 }
 .bodyy{
     height: 100%;
@@ -222,7 +214,6 @@ body{
     background-image:url(/img/bild7.jpg) ;
 }
 .bi-4{
-    grid-area: sc1 ;
     background-image: url(/img/bild8.jpg);
     
 }
