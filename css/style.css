@@ -176,7 +176,7 @@ body{
     text-decoration: none;
 }
 .bild:hover{
-    background-color: rgb(31, 29, 3);
+    background-color: rgb(37, 1, 48);
     color: wheat;
     cursor: pointer;
     transform: scale(1.03);
@@ -228,12 +228,12 @@ body{
 }
 .bi h2{
     padding: 10px;
-    color: aqua;
     font-family: "Press Start 2P", system-ui;
 
 }
 .bi p{
     padding:10px ;
+    font-size: 25px;
     color: aliceblue;
 
 }
@@ -248,7 +248,7 @@ body{
     text-decoration: none;
 }
 .bi:hover{
-    background-color: rgb(19, 13, 6);
+    background-color: rgb(17, 6, 54);
     color: wheat;
     cursor: pointer;
     transform: scale(1.03);
@@ -297,7 +297,7 @@ body{
 
 }
 .bil{
-    background: rgb(196, 2, 173) ;
+    background: rgb(93, 1, 67) ;
     width: 270px;
     margin: 10px ;
     border-radius: 15px 15px 0 0;
@@ -322,17 +322,15 @@ body{
 .bil h2{
     padding: 10px;
     font-size: 25px;
-    color: rgb(4, 197, 203);
     font-family: "Press Start 2P", system-ui;
 
 }
 .bil p{
     padding:10px ;
-    color: rgb(4, 197, 203);
+    color: rgb(243, 243, 243);
     font-size: medium;
-    padding-left: 5px;
-    padding-right: 5px;
-    font-family: cursive;
+    padding:10px ;
+    font-size: 25px;
 
 }
 
@@ -346,7 +344,7 @@ body{
     text-decoration: none;
 }
 .bil:hover{
-    background-color: rgb(31, 29, 3);
+    background-color: rgb(58, 4, 41);
     color: wheat;
     cursor: pointer;
     transform: scale(1.03);
